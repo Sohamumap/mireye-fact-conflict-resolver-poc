@@ -1,0 +1,13 @@
+[
+ {"attr": "year_built", "value": 1962, "source": "county_assessor", "as_of": "2025-07-01", "ref": "APN 004-221-17, assessor roll 2025"},
+ {"attr": "year_built", "value": 1965, "source": "listing", "as_of": "2024-03-10", "ref": "listing #88213"},
+ {"attr": "floors", "value": 3, "source": "county_assessor", "as_of": "2025-07-01", "ref": "APN 004-221-17"},
+ {"attr": "floors", "value": 4, "source": "permit", "as_of": "2025-11-02", "ref": "permit BLD-2025-04417 (vertical addition, finaled)"},
+ {"attr": "floors", "value": 4, "source": "listing", "as_of": "2026-09-14", "ref": "listing #91002"},
+ {"attr": "sqft", "value": 18400, "source": "county_assessor", "as_of": "2025-07-01", "ref": "APN 004-221-17"},
+ {"attr": "sqft", "value": 18750, "source": "listing", "as_of": "2026-09-14", "ref": "listing #91002"},
+ {"attr": "zoning", "value": "C-2", "source": "zoning_map", "as_of": "2026-01-15", "ref": "city zoning map rev. 2026-01"},
+ {"attr": "zoning", "value": "C-1", "source": "county_assessor", "as_of": "2019-07-01", "ref": "assessor roll 2019"},
+ {"attr": "flood_zone", "value": "AE", "source": "fema", "as_of": "2024-06-30", "ref": "FIRM panel 06075C0120H"},
+ {"attr": "flood_zone", "value": "X", "source": "listing", "as_of": "2026-09-14", "ref": "listing #91002"}
+]
